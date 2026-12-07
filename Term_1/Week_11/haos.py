@@ -18,7 +18,7 @@ dot_phi_2_0 = 1.0
 m_1 = 1.0
 m_2 = 1.0
 L_1 = 1.0
-L_2 = 1.0
+L_2 = 2.0
 g = 9.81
 
 solver_type = "rk4"  # euler, heun, rk4
