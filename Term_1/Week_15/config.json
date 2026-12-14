@@ -1,0 +1,14 @@
+{
+    "output_filename": "data/d1817cd0bf6e.csv",
+    "solver_type": "rk4",
+    "system_type": "math",
+    "t_0": 10000,
+    "dt": 0.001,
+    "dt_output": 0.01,
+    "q_1_0": 1.0,
+    "v_1_0": 0.0,
+    "omega_0": 1.0,
+    "gamma": 0.2,
+    "Omega": 1.0,
+    "F_0": 1.0
+}

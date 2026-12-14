@@ -1,0 +1,13 @@
+{
+    "output_filename": "data/76c0f428d19c.csv",
+    "solver_type": "rk4",
+    "system_type": "kapitza",
+    "t_0": 10,
+    "dt": 1e-06,
+    "dt_output": 0.001,
+    "q_1_0": 1.5,
+    "v_1_0": 0.0,
+    "g": 9.81,
+    "a": 0.1,
+    "nu": 200
+}
